@@ -1,0 +1,390 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+��́ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec44h (126020) map[0m
+[0;32mI (135) esp_image: segment 1: paddr=0002ec6c vaddr=3ffb0000 size=013ach (  5036) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9d7f4h (645108) map[0m
+[0;32mI (368) esp_image: segment 3: paddr=000cd81c vaddr=3ffb13ac size=0315ch ( 12636) load[0m
+[0;32mI (373) esp_image: segment 4: paddr=000d0980 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (409) esp_image: segment 5: paddr=000e5e70 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (420) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (420) boot: Disabling RNG early entropy source...[0m
+[0;32mI (431) cpu_start: Multicore app[0m
+[0;32mI (439) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (439) cpu_start: Pro cpu start user code[0m
+[0;32mI (439) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (441) app_init: Application information:[0m
+[0;32mI (445) app_init: Project name:     hardware[0m
+[0;32mI (449) app_init: App version:      1[0m
+[0;32mI (452) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (457) app_init: ELF file SHA256:  a3e9ba895...[0m
+[0;32mI (462) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (467) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (471) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (475) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (479) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (485) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (490) heap_init: At 3FFB8F38 len 000270C8 (156 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (501) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (513) spi_flash: detected chip: generic[0m
+[0;32mI (515) spi_flash: flash io: dio[0m
+[0;33mW (518) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (542) main_task: Calling app_main()[0m
+[0;32mI (582) wifi:wifi driver task: 3ffc0720, prio:23, stack:6656, core=0[0m
+[0;32mI (592) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (592) wifi:wifi certification version: v7.0[0m
+[0;32mI (592) wifi:config NVS flash: enabled[0m
+[0;32mI (592) wifi:config nano formatting: disabled[0m
+[0;32mI (592) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (602) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (602) wifi:Init management short buffer num: 32[0m
+[0;32mI (612) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (612) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (622) wifi:Init static rx buffer num: 10[0m
+[0;32mI (622) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (622) wifi_init: rx ba win: 6[0m
+[0;32mI (632) wifi_init: accept mbox: 6[0m
+[0;32mI (632) wifi_init: tcpip mbox: 32[0m
+[0;32mI (632) wifi_init: udp mbox: 6[0m
+[0;32mI (642) wifi_init: tcp mbox: 6[0m
+[0;32mI (642) wifi_init: tcp tx win: 5760[0m
+[0;32mI (642) wifi_init: tcp rx win: 5760[0m
+[0;32mI (642) wifi_init: tcp mss: 1440[0m
+[0;32mI (652) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (652) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (662) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (662) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (752) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (752) wifi:enable tsf[0m
+[0;32mI (772) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (772) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (772) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (802) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (812) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+Distance: 88.24 cm | Level: 55.88%
+[1;31mE (4012) esp-tls: [sock=54] uonnnreachable[0m
+[1;31mE (4012) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4012) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4022) SYSTEM: HTTP POST failed[0m
+Distance: 89.01 cm | Level: 55.50%
+[1;31mE (5272) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (5272) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (5272) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (5282) SYSTEM: HTTP POST failed[0m
+Distance: 88.61 cm | Level: 55.69%
+[1;31mE (6532) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (6532) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (6532) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (6542) SYSTEM: HTTP POST failed[0m
+Distance: 57.77 cm | Level: 71.12%
+[1;31mE (7792) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (7792) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (7792) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (7802) SYSTEM: HTTP POST failed[0m
+Distance: 7.95 cm | Level: 96.03%
+[1;31mE (9052) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (9052) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9052) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (9062) SYSTEM: HTTP POST failed[0m
+Distance: 259.01 cm | Level: 0.00%
+[1;31mE (10402) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (10402) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (10402) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (10412) SYSTEM: HTTP POST failed[0m
+Distance: 7.34 cm | Level: 96.33%
+[1;31mE (11662) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (11662) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (11662) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (11672) SYSTEM: HTTP POST failed[0m
+Distance: 7.46 cm | Level: 96.27%
+[1;31mE (12922) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (12922) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (12922) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (12932) SYSTEM: HTTP POST failed[0m
+Distance: 88.37 cm | Level: 55.82%
+[1;31mE (14182) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (14182) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (14182) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (14192) SYSTEM: HTTP POST failed[0m
+Distance: 88.24 cm | Level: 55.88%
+[1;31mE (15442) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (15442) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (15442) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (15452) SYSTEM: HTTP POST failed[0m
+Distance: 43.59 cm | Level: 78.20%
+[1;31mE (16702) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (16702) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (16702) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (16712) SYSTEM: HTTP POST failed[0m
+Distance: 8.26 cm | Level: 95.87%
+[1;31mE (17962) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (17962) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (17962) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (17972) SYSTEM: HTTP POST failed[0m
+Distance: 59.07 cm | Level: 70.46%
+[1;31mE (19222) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (19222) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (19222) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (19232) SYSTEM: HTTP POST failed[0m
+Distance: 68.01 cm | Level: 66.00%
+[1;31mE (20502) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (20502) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (20502) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (20512) SYSTEM: HTTP POST failed[0m
+Distance: 6.48 cm | Level: 96.76%
+[1;31mE (21762) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (21762) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (21762) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (21772) SYSTEM: HTTP POST failed[0m
+Distance: 6.41 cm | Level: 96.79%
+[1;31mE (23022) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (23022) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (23022) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (23032) SYSTEM: HTTP POST failed[0m
+Distance: 6.12 cm | Level: 96.94%
+[1;31mE (24282) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (24282) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (24282) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (24292) SYSTEM: HTTP POST failed[0m
+Distance: 39.34 cm | Level: 80.33%
+[1;31mE (25542) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (25542) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (25542) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (25552) SYSTEM: HTTP POST failed[0m
+Distance: 87.73 cm | Level: 56.14%
+[1;31mE (26802) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (26802) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (26802) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (26812) SYSTEM: HTTP POST failed[0m
+Distance: 88.01 cm | Level: 55.99%
+[1;31mE (28062) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (28062) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (28062) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (28072) SYSTEM: HTTP POST failed[0m
+Distance: 88.21 cm | Level: 55.90%
+[1;31mE (29322) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (29322) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (29322) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (29332) SYSTEM: HTTP POST failed[0m
+Distance: 83.48 cm | Level: 58.26%
+[1;31mE (30582) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (30582) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (30582) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (30592) SYSTEM: HTTP POST failed[0m
+Distance: 218.41 cm | Level: 0.00%
+[1;31mE (31912) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (31912) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (31912) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (31922) SYSTEM: HTTP POST failed[0m
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 53.77 cm | Level: 73.12%
+[1;31mE (42982) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (42982) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (42982) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (42992) SYSTEM: HTTP POST failed[0m
+Distance: 11.40 cm | Level: 94.30%
+[1;31mE (44242) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (44242) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (44242) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (44252) SYSTEM: HTTP POST failed[0m
+Distance: 9.72 cm | Level: 95.14%
+[1;31mE (45502) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (45502) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (45502) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (45512) SYSTEM: HTTP POST failed[0m
+Distance: 10.41 cm | Level: 94.79%
+[1;31mE (46762) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (46762) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (46762) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (46772) SYSTEM: HTTP POST failed[0m
+Distance: 9.57 cm | Level: 95.22%
+[1;31mE (48022) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (48022) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (48022) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (48032) SYSTEM: HTTP POST failed[0m
+Distance: 9.70 cm | Level: 95.15%
+[1;31mE (49282) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (49282) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (49282) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (49292) SYSTEM: HTTP POST failed[0m
+Distance: 10.12 cm | Level: 94.94%
+[1;31mE (50542) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (50542) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (50542) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (50552) SYSTEM: HTTP POST failed[0m
+Distance: 10.14 cm | Level: 94.93%
+[1;31mE (51802) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (51802) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (51802) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (51812) SYSTEM: HTTP POST failed[0m
+Distance: 77.22 cm | Level: 61.39%
+[1;31mE (53132) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (53132) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (53132) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (53142) SYSTEM: HTTP POST failed[0m
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 8.60 cm | Level: 95.70%
+[1;31mE (71192) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (71192) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (71192) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (71202) SYSTEM: HTTP POST failed[0m
+Distance: 8.85 cm | Level: 95.58%
+[1;31mE (72452) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (72452) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (72452) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (72462) SYSTEM: HTTP POST failed[0m
+Distance: 8.71 cm | Level: 95.65%
+[1;31mE (73712) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (73712) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (73712) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (73722) SYSTEM: HTTP POST failed[0m
+Distance: 149.20 cm | Level: 25.40%
+[1;31mE (75022) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (75022) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (75022) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (75032) SYSTEM: HTTP POST failed[0m
+Distance: 87.02 cm | Level: 56.49%
+[1;31mE (76322) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (76322) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (76322) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (76332) SYSTEM: HTTP POST failed[0m
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 12.08 cm | Level: 93.96%
+[1;31mE (98582) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (98582) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (98582) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (98592) SYSTEM: HTTP POST failed[0m
+Distance: 22.95 cm | Level: 88.52%
+[1;31mE (99842) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (99842) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (99842) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (99852) SYSTEM: HTTP POST failed[0m
+Distance: 19.36 cm | Level: 90.32%
+[1;31mE (101102) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (101102) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (101102) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (101112) SYSTEM: HTTP POST failed[0m
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading

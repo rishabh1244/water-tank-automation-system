@@ -1,0 +1,356 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+xׁJu�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1eb1ch (125724) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=0002eb44 vaddr=3ffb0000 size=014d4h (  5332) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9cfc0h (643008) map[0m
+[0;32mI (367) esp_image: segment 3: paddr=000ccfe8 vaddr=3ffb14d4 size=03024h ( 12324) load[0m
+[0;32mI (372) esp_image: segment 4: paddr=000d0014 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (408) esp_image: segment 5: paddr=000e5504 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (419) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (419) boot: Disabling RNG early entropy source...[0m
+[0;32mI (430) cpu_start: Multicore app[0m
+[0;32mI (438) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (438) cpu_start: Pro cpu start user code[0m
+[0;32mI (438) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (440) app_init: Application information:[0m
+[0;32mI (444) app_init: Project name:     hardware[0m
+[0;32mI (448) app_init: App version:      1[0m
+[0;32mI (451) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (456) app_init: ELF file SHA256:  8d2efeeab...[0m
+[0;32mI (461) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (466) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (470) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (474) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (478) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (484) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (489) heap_init: At 3FFB8F28 len 000270D8 (156 KiB): DRAM[0m
+[0;32mI (494) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (500) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (505) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (512) spi_flash: detected chip: generic[0m
+[0;32mI (514) spi_flash: flash io: dio[0m
+[0;33mW (517) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (531) main_task: Started on CPU0[0m
+[0;32mI (541) main_task: Calling app_main()[0m
+[0;32mI (571) wifi:wifi driver task: 3ffc0650, prio:23, stack:6656, core=0[0m
+[0;32mI (571) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (571) wifi:wifi certification version: v7.0[0m
+[0;32mI (571) wifi:config NVS flash: enabled[0m
+[0;32mI (571) wifi:config nano formatting: disabled[0m
+[0;32mI (581) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (581) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (591) wifi:Init management short buffer num: 32[0m
+[0;32mI (591) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (591) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (601) wifi:Init static rx buffer num: 10[0m
+[0;32mI (601) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (611) wifi_init: rx ba win: 6[0m
+[0;32mI (611) wifi_init: accept mbox: 6[0m
+[0;32mI (611) wifi_init: tcpip mbox: 32[0m
+[0;32mI (611) wifi_init: udp mbox: 6[0m
+[0;32mI (621) wifi_init: tcp mbox: 6[0m
+[0;32mI (621) wifi_init: tcp tx win: 5760[0m
+[0;32mI (621) wifi_init: tcp rx win: 5760[0m
+[0;32mI (631) wifi_init: tcp mss: 1440[0m
+[0;32mI (631) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (631) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (641) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (671) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;33mW (671) phy_init: failed to load RF calibration data (0x1102), falling back to full calibration[0m
+[0;32mI (751) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(2)[0m
+[0;32mI (761) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (761) wifi:enable tsf[0m
+Sending: 101.00 cm
+[1;31mE (3771) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (3771) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (3771) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3781) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 102.00 cm
+[1;31mE (4781) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (4781) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4781) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4781) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 103.00 cm
+[1;31mE (5791) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (5791) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (5791) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (5791) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 104.00 cm
+[1;31mE (6801) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (6801) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (6801) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (6801) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 105.00 cm
+[1;31mE (7811) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (7811) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (7811) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (7811) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 106.00 cm
+[1;31mE (8821) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (8821) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (8821) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (8821) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 107.00 cm
+[1;31mE (9831) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (9831) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9831) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (9831) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 108.00 cm
+[1;31mE (10841) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (10841) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (10841) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (10841) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 109.00 cm
+[1;31mE (11851) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (11851) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (11851) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (11851) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 110.00 cm
+[1;31mE (12861) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (12861) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (12861) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (12861) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 111.00 cm
+[1;31mE (13871) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (13871) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (13871) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (13871) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 112.00 cm
+[1;31mE (14881) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (14881) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (14881) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (14881) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 113.00 cm
+[1;31mE (15891) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (15891) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (15891) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (15891) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 114.00 cm
+[1;31mE (16901) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (16901) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (16901) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (16901) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 115.00 cm
+[1;31mE (17911) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (17911) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (17911) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (17911) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 116.00 cm
+[1;31mE (18921) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (18921) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (18921) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (18921) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 117.00 cm
+[1;31mE (19931) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (19931) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (19931) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (19931) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 118.00 cm
+[1;31mE (20941) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (20941) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (20941) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (20941) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 119.00 cm
+[1;31mE (21951) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (21951) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (21951) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (21951) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 120.00 cm
+[1;31mE (22961) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (22961) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (22961) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (22961) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 100.00 cm
+[1;31mE (23971) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (23971) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (23971) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (23971) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 101.00 cm
+[1;31mE (24981) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (24981) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (24981) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (24981) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 102.00 cm
+[1;31mE (25991) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (25991) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (25991) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (25991) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 103.00 cm
+[1;31mE (27001) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (27001) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (27001) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (27001) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 104.00 cm
+[1;31mE (28011) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (28011) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (28011) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (28011) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 105.00 cm
+[1;31mE (29021) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (29021) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (29021) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (29021) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 106.00 cm
+[1;31mE (30031) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (30031) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (30031) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (30031) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 107.00 cm
+[1;31mE (31041) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (31041) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (31041) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (31041) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 108.00 cm
+[1;31mE (32051) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (32051) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (32051) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (32051) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 109.00 cm
+[1;31mE (33061) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (33061) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (33061) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (33061) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 110.00 cm
+[1;31mE (34071) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (34071) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (34071) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (34071) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 111.00 cm
+[1;31mE (35081) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (35081) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (35081) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (35081) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 112.00 cm
+[1;31mE (36091) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (36091) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (36091) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (36091) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 113.00 cm
+[1;31mE (37101) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (37101) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (37101) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (37101) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 114.00 cm
+[1;31mE (38111) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (38111) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (38111) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (38111) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 115.00 cm
+[1;31mE (39121) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (39121) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (39121) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (39121) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 116.00 cm
+[1;31mE (40131) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (40131) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (40131) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (40131) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 117.00 cm
+[1;31mE (41141) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (41141) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (41141) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (41141) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 118.00 cm
+[1;31mE (42151) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (42151) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (42151) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (42151) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 119.00 cm
+[1;31mE (43161) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (43161) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (43161) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (43161) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 120.00 cm
+[1;31mE (44171) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (44171) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (44171) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (44171) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 100.00 cm
+[1;31mE (45181) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (45181) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (45181) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (45181) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 101.00 cm
+[1;31mE (46191) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (46191) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (46191) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (46191) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 102.00 cm
+[1;31mE (47201) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (47201) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (47201) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (47201) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 103.00 cm
+[1;31mE (48211) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (48211) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (48211) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (48211) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 104.00 cm
+[1;31mE (49221) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (49221) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (49221) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (49221) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 105.00 cm
+[1;31mE (50231) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (50231) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (50231) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (50231) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 106.00 cm
+[1;31mE (51241) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (51241) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (51241) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (51241) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 107.00 cm
+[1;31mE (52251) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (52251) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (52251) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (52251) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 108.00 cm
+[1;31mE (53261) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (53261) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (53261) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (53261) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 109.00 cm
+[1;31mE (54271) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (54271) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (54271) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (54271) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 110.00 cm
+[1;31mE (55281) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (55281) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (55281) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (55281) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 111.00 cm
+[1;31mE (56291) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (56291) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (56291) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (56291) HTTP_CLIENT: HTTP POST failed[0m
+Sending: 112.00 cm
+[1;31mE (57301) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (57301) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (57301) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (57301) HTTP_CLIENT: HTTP POST failed[0m

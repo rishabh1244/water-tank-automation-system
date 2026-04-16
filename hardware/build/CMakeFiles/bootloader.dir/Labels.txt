@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/rishabh/code/Innovathon/hardware/build/CMakeFiles/bootloader
+/home/rishabh/code/Innovathon/hardware/build/CMakeFiles/bootloader.rule
+/home/rishabh/code/Innovathon/hardware/build/CMakeFiles/bootloader-complete.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/rishabh/code/Innovathon/hardware/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

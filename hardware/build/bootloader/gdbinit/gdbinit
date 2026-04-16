@@ -1,0 +1,2 @@
+source /home/rishabh/code/Innovathon/hardware/build/bootloader/gdbinit/symbols
+source /home/rishabh/code/Innovathon/hardware/build/bootloader/gdbinit/connect

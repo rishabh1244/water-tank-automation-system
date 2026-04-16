@@ -1,0 +1,543 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+́Jul �ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1eb1ch (125724) map[0m
+[0;32mI (134) esp_image: segment 1: paddr=0002eb44 vaddr=3ffb0000 size=014d4h (  5332) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9cfc0h (643008) map[0m
+[0;32mI (367) esp_image: segment 3: paddr=000ccfe8 vaddr=3ffb14d4 size=03024h ( 12324) load[0m
+[0;32mI (372) esp_image: segment 4: paddr=000d0014 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (408) esp_image: segment 5: paddr=000e5504 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (419) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (419) boot: Disabling RNG early entropy source...[0m
+[0;32mI (430) cpu_start: Multicore app[0m
+[0;32mI (438) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (438) cpu_start: Pro cpu start user code[0m
+[0;32mI (438) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (440) app_init: Application information:[0m
+[0;32mI (444) app_init: Project name:     hardware[0m
+[0;32mI (448) app_init: App version:      1[0m
+[0;32mI (451) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (456) app_init: ELF file SHA256:  ed21c941c...[0m
+[0;32mI (461) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (466) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (470) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (474) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (478) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (484) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (489) heap_init: At 3FFB8F28 len 000270D8 (156 KiB): DRAM[0m
+[0;32mI (494) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (500) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (505) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (512) spi_flash: detected chip: generic[0m
+[0;32mI (514) spi_flash: flash io: dio[0m
+[0;33mW (517) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (531) main_task: Started on CPU0[0m
+[0;32mI (541) main_task: Calling app_main()[0m
+[0;32mI (581) wifi:wifi driver task: 3ffc0794, prio:23, stack:6656, core=0[0m
+[0;32mI (591) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (591) wifi:wifi certification version: v7.0[0m
+[0;32mI (591) wifi:config NVS flash: enabled[0m
+[0;32mI (591) wifi:config nano formatting: disabled[0m
+[0;32mI (591) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (601) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (601) wifi:Init management short buffer num: 32[0m
+[0;32mI (611) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (611) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (621) wifi:Init static rx buffer num: 10[0m
+[0;32mI (621) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (621) wifi_init: rx ba win: 6[0m
+[0;32mI (631) wifi_init: accept mbox: 6[0m
+[0;32mI (631) wifi_init: tcpip mbox: 32[0m
+[0;32mI (631) wifi_init: udp mbox: 6[0m
+[0;32mI (631) wifi_init: tcp mbox: 6[0m
+[0;32mI (641) wifi_init: tcp tx win: 5760[0m
+[0;32mI (641) wifi_init: tcp rx win: 5760[0m
+[0;32mI (641) wifi_init: tcp mss: 1440[0m
+[0;32mI (651) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (651) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (661) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (681) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (771) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (771) wifi:enable tsf[0m
+[0;32mI (1041) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (1041) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (1051) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (1051) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (1111) wifi:connected with JioFiber-Pi4T9, aid = 1, channel 1, BW20, bssid = aa:ca:e7:c1:85:65[0m
+[0;32mI (1111) wifi:security: WPA2-PSK, phy: bgn, rssi: -63[0m
+[0;32mI (1131) wifi:pm start, type: 1[0m
+
+[0;32mI (1131) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (1191) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (1191) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+Sending: 101.00 cm
+[1;31mE (3771) esp-tls: [sock=54] connect() error:bHosle[0m
+[1;31mE (3771) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (3771) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (3781) HTTP_CLIENT: HTTP POST failed[0m
+[0;32mI (4261) wifi:<ba-add>idx:0 (ifx:0, aa:ca:e7:c1:85:65), tid:0, ssn:0, winSize:64[0m
+Sending: 102.00 cm
+[1;31mE (4781) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (4781) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4781) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4791) HTTP_CLIENT: HTTP POST failed[0m
+[0;32mI (5281) esp_netif_handlers: sta ip: 192.168.29.131, mask: 255.255.255.0, gw: 192.168.29.1[0m
+Sending: 103.00 cm
+[0;32mI (5911) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (6961) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (8001) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (9051) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (10091) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (11151) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (12181) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (13231) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (14261) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (15311) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (16351) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (17401) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (18441) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (19481) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (20511) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (21551) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (22601) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (23641) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (24681) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (25721) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (26751) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (27801) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (28841) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (29881) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (30921) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (31961) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (33001) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (34051) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (35091) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (36141) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (37181) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (38211) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (39261) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (40321) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (41371) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (42411) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (43441) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (44481) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (45521) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (46571) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (47621) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (48661) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (49691) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (50731) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (51771) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (52821) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (53851) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (54891) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (55941) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (56981) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (58021) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (59071) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (60121) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (61151) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (62191) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (63231) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (64281) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (65311) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (66351) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (67391) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (68421) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (69461) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (70501) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (71551) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (72591) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (73631) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (74671) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (75711) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (76741) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (77781) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (78811) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (79851) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (80891) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (81931) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (82961) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (84011) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (85041) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (86101) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (87151) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (88181) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (89211) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (90251) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (91311) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (92361) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (93391) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (94431) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (95471) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (96501) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (97541) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (98591) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (99631) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (100671) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (101701) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (102741) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (103791) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (104841) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (105881) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (106931) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (107971) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (109011) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (110061) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (111101) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (112131) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (113181) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (114211) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (115251) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (116281) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (117331) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (118411) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (119451) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (120511) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (121551) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (122591) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (123631) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (124661) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (125691) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (126741) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (127781) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (128831) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (129871) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (130901) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (131951) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (133011) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (134061) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (135111) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (136161) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (137201) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (138231) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (139271) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (140311) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (141351) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (142391) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (143431) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (144481) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (145521) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (146571) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (147611) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (148661) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (149701) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (150731) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (151771) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (152811) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (153841) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (154881) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (155931) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (156971) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (158011) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (159051) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (160101) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (161131) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (162181) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (163221) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (164331) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (165361) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (166401) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (167451) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (168491) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (169541) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (170581) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (171611) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (172651) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (173681) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (174721) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (175751) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (176801) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (177831) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (178881) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (179921) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (180961) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (182001) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (183071) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (184121) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (185151) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (186191) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (187221) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (188261) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (189321) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (190351) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (191391) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (192421) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (193451) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (194491) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (195541) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (196581) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (197621) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (198651) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (199691) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (200721) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (201751) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (202781) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (203821) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (204851) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (205881) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (206921) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (207961) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (208991) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (210021) HTTP_CLIENT: Status = 200[0m
+Sending: 111.00 cm
+[0;32mI (211061) HTTP_CLIENT: Status = 200[0m
+Sending: 112.00 cm
+[0;32mI (212091) HTTP_CLIENT: Status = 200[0m
+Sending: 113.00 cm
+[0;32mI (213121) HTTP_CLIENT: Status = 200[0m
+Sending: 114.00 cm
+[0;32mI (214151) HTTP_CLIENT: Status = 200[0m
+Sending: 115.00 cm
+[0;32mI (215191) HTTP_CLIENT: Status = 200[0m
+Sending: 116.00 cm
+[0;32mI (216221) HTTP_CLIENT: Status = 200[0m
+Sending: 117.00 cm
+[0;32mI (217261) HTTP_CLIENT: Status = 200[0m
+Sending: 118.00 cm
+[0;32mI (218311) HTTP_CLIENT: Status = 200[0m
+Sending: 119.00 cm
+[0;32mI (219361) HTTP_CLIENT: Status = 200[0m
+Sending: 120.00 cm
+[0;32mI (220391) HTTP_CLIENT: Status = 200[0m
+Sending: 100.00 cm
+[0;32mI (221431) HTTP_CLIENT: Status = 200[0m
+Sending: 101.00 cm
+[0;32mI (222471) HTTP_CLIENT: Status = 200[0m
+Sending: 102.00 cm
+[0;32mI (223521) HTTP_CLIENT: Status = 200[0m
+Sending: 103.00 cm
+[0;32mI (224581) HTTP_CLIENT: Status = 200[0m
+Sending: 104.00 cm
+[0;32mI (225611) HTTP_CLIENT: Status = 200[0m
+Sending: 105.00 cm
+[0;32mI (226641) HTTP_CLIENT: Status = 200[0m
+Sending: 106.00 cm
+[0;32mI (227671) HTTP_CLIENT: Status = 200[0m
+Sending: 107.00 cm
+[0;32mI (229051) HTTP_CLIENT: Status = 200[0m
+Sending: 108.00 cm
+[0;32mI (230671) HTTP_CLIENT: Status = 200[0m
+Sending: 109.00 cm
+[0;32mI (232121) HTTP_CLIENT: Status = 200[0m
+Sending: 110.00 cm
+[0;32mI (233161) HTTP_CLIENT: Status = 200[0m

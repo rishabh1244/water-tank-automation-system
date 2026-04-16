@@ -1,0 +1,418 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+ets �ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=08c20h ( 35872) map[0m
+[0;32mI (102) esp_image: segment 1: paddr=00018c48 vaddr=3ffb0000 size=02a04h ( 10756) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0001b654 vaddr=40080000 size=049c4h ( 18884) load[0m
+[0;32mI (115) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=0cf60h ( 53088) map[0m
+[0;32mI (134) esp_image: segment 4: paddr=0002cf88 vaddr=400849c4 size=06108h ( 24840) load[0m
+[0;32mI (144) esp_image: segment 5: paddr=00033098 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (150) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (150) boot: Disabling RNG early entropy source...[0m
+[0;32mI (162) cpu_start: Multicore app[0m
+[0;32mI (171) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (171) cpu_start: Pro cpu start user code[0m
+[0;32mI (171) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (173) app_init: Application information:[0m
+[0;32mI (177) app_init: Project name:     hardware[0m
+[0;32mI (181) app_init: App version:      1[0m
+[0;32mI (184) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (189) app_init: ELF file SHA256:  79a74a393...[0m
+[0;32mI (193) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (199) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (203) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (207) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (211) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (217) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (222) heap_init: At 3FFB33A8 len 0002CC58 (179 KiB): DRAM[0m
+[0;32mI (227) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (233) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (238) heap_init: At 4008AACC len 00015534 (85 KiB): IRAM[0m
+[0;32mI (245) spi_flash: detected chip: generic[0m
+[0;32mI (247) spi_flash: flash io: dio[0m
+[0;33mW (250) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (263) main_task: Started on CPU0[0m
+[0;32mI (273) main_task: Calling app_main()[0m
+No valid reading
+Distance: 25.38 cm
+Distance: 22.12 cm
+Distance: 54.35 cm
+Distance: 46.63 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 39.31 cm
+No valid reading
+Distance: 279.49 cm
+Distance: 103.00 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 110.51 cm
+No valid reading
+No valid reading
+No valid reading
+Distance: 20.80 cm
+No valid reading
+No valid reading
+Distance: 20.29 cm
+Distance: 107.17 cm
+No valid reading
+No valid reading
+Distance: 89.20 cm
+Distance: 98.51 cm
+No valid reading
+No valid reading
+Distance: 84.34 cm
+Distance: 91.39 cm
+Distance: 104.49 cm
+No valid reading
+No valid reading
+No valid reading
+Distance: 142.40 cm
+No valid reading
+No valid reading
+Distance: 115.88 cm
+No valid reading
+No valid reading
+Distance: 135.33 cm
+Distance: 128.09 cm
+Distance: 215.76 cm
+Distance: 116.17 cm
+Distance: 37.42 cm
+Distance: 154.66 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 142.52 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 182.58 cm
+No valid reading
+Distance: 204.22 cm
+No valid reading
+No valid reading
+No valid reading
+Distance: 184.45 cm
+No valid reading
+No valid reading
+No valid reading
+Distance: 165.41 cm
+Distance: 175.80 cm
+No valid reading
+Distance: 40.23 cm
+Distance: 57.40 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 181.79 cm
+Distance: 311.77 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 184.86 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 223.24 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 66.28 cm
+Distance: 105.27 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 53.04 cm
+Distance: 179.82 cm
+Distance: 62.44 cm
+Distance: 64.78 cm
+Distance: 128.54 cm
+Distance: 111.70 cm
+Distance: 122.78 cm
+No valid reading
+Distance: 221.84 cm
+Distance: 220.07 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+Distance: 220.02 cm
+Distance: 81.63 cm
+Distance: 86.25 cm
+No valid reading
+No valid reading
+Distance: 108.99 cm
+Distance: 70.80 cm
+Distance: 72.27 cm
+Distance: 73.52 cm
+Distance: 74.60 cm
+Distance: 75.72 cm
+Distance: 73.64 cm
+Distance: 22.38 cm
+Distance: 42.05 cm
+Distance: 41.78 cm
+Distance: 218.18 cm
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
+No valid reading
