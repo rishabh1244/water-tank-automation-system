@@ -1,0 +1,365 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+ׁJuets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec44h (126020) map[0m
+[0;32mI (135) esp_image: segment 1: paddr=0002ec6c vaddr=3ffb0000 size=013ach (  5036) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9d7f8h (645112) map[0m
+[0;32mI (368) esp_image: segment 3: paddr=000cd820 vaddr=3ffb13ac size=0315ch ( 12636) load[0m
+[0;32mI (373) esp_image: segment 4: paddr=000d0984 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (409) esp_image: segment 5: paddr=000e5e74 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (420) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (420) boot: Disabling RNG early entropy source...[0m
+[0;32mI (431) cpu_start: Multicore app[0m
+[0;32mI (439) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (439) cpu_start: Pro cpu start user code[0m
+[0;32mI (439) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (441) app_init: Application information:[0m
+[0;32mI (445) app_init: Project name:     hardware[0m
+[0;32mI (449) app_init: App version:      1[0m
+[0;32mI (452) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (457) app_init: ELF file SHA256:  f18ebfa7a...[0m
+[0;32mI (462) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (467) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (471) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (475) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (479) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (485) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (490) heap_init: At 3FFB8F38 len 000270C8 (156 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (501) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (513) spi_flash: detected chip: generic[0m
+[0;32mI (515) spi_flash: flash io: dio[0m
+[0;33mW (518) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (542) main_task: Calling app_main()[0m
+[0;32mI (572) wifi:wifi driver task: 3ffc07a4, prio:23, stack:6656, core=0[0m
+[0;32mI (582) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (582) wifi:wifi certification version: v7.0[0m
+[0;32mI (582) wifi:config NVS flash: enabled[0m
+[0;32mI (582) wifi:config nano formatting: disabled[0m
+[0;32mI (592) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (592) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (592) wifi:Init management short buffer num: 32[0m
+[0;32mI (602) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (602) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (612) wifi:Init static rx buffer num: 10[0m
+[0;32mI (612) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (622) wifi_init: rx ba win: 6[0m
+[0;32mI (622) wifi_init: accept mbox: 6[0m
+[0;32mI (622) wifi_init: tcpip mbox: 32[0m
+[0;32mI (622) wifi_init: udp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp tx win: 5760[0m
+[0;32mI (632) wifi_init: tcp rx win: 5760[0m
+[0;32mI (632) wifi_init: tcp mss: 1440[0m
+[0;32mI (642) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (642) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (652) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (652) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (742) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (742) wifi:enable tsf[0m
+[0;32mI (762) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (762) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (772) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (822) wifi:connected with JioFiber-Pi4T9, aid = 1, channel 1, BW20, bssid = aa:ca:e7:c1:85:65[0m
+[0;32mI (832) wifi:security: WPA2-PSK, phy: bgn, rssi: -43[0m
+[0;32mI (832) wifi:pm start, type: 1[0m
+
+[0;32mI (832) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (852) wifi:<ba-add>idx:0 (ifx:0, aa:ca:e7:c1:85:65), tid:0, ssn:0, winSize:64[0m
+[0;32mI (872) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (872) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1862) esp_netif_handlers: sta ip: 192.168.29.131, mask: 255.255.255.0, gw: 192.168.29.1[0m
+Distance: 30.59 cm | Level: 0.00%
+[0;32mI (4302) SYSTEM: Sent! Status = 200[0m
+Distance: 30.99 cm | Level: 0.00%
+[0;32mI (5592) SYSTEM: Sent! Status = 200[0m
+Distance: 30.15 cm | Level: 0.00%
+[0;32mI (6882) SYSTEM: Sent! Status = 200[0m
+Distance: 30.17 cm | Level: 0.00%
+[0;32mI (8162) SYSTEM: Sent! Status = 200[0m
+Distance: 9.19 cm | Level: 20.07%
+[0;32mI (9552) SYSTEM: Sent! Status = 200[0m
+Distance: 7.74 cm | Level: 32.65%
+[0;32mI (10842) SYSTEM: Sent! Status = 200[0m
+Distance: 8.26 cm | Level: 28.15%
+[0;32mI (12122) SYSTEM: Sent! Status = 200[0m
+Distance: 7.93 cm | Level: 31.07%
+[0;32mI (13402) SYSTEM: Sent! Status = 200[0m
+Distance: 7.95 cm | Level: 30.83%
+[0;32mI (14702) SYSTEM: Sent! Status = 200[0m
+Distance: 7.81 cm | Level: 32.12%
+[0;32mI (15982) SYSTEM: Sent! Status = 200[0m
+Distance: 7.42 cm | Level: 35.46%
+[0;32mI (17282) SYSTEM: Sent! Status = 200[0m
+Distance: 22.44 cm | Level: 0.00%
+[0;32mI (18672) SYSTEM: Sent! Status = 200[0m
+Distance: 7.72 cm | Level: 32.89%
+[0;32mI (19972) SYSTEM: Sent! Status = 200[0m
+Distance: 20.17 cm | Level: 0.00%
+[0;32mI (21292) SYSTEM: Sent! Status = 200[0m
+Distance: 14.03 cm | Level: 0.00%
+[0;32mI (22582) SYSTEM: Sent! Status = 200[0m
+Distance: 26.16 cm | Level: 0.00%
+[0;32mI (23872) SYSTEM: Sent! Status = 200[0m
+Distance: 17.72 cm | Level: 0.00%
+[0;32mI (25172) SYSTEM: Sent! Status = 200[0m
+Distance: 31.93 cm | Level: 0.00%
+[0;32mI (26512) SYSTEM: Sent! Status = 200[0m
+Distance: 37.99 cm | Level: 0.00%
+[0;32mI (27872) SYSTEM: Sent! Status = 200[0m
+Distance: 41.88 cm | Level: 0.00%
+[0;32mI (29192) SYSTEM: Sent! Status = 200[0m
+Distance: 127.20 cm | Level: 0.00%
+[0;32mI (30602) SYSTEM: Sent! Status = 200[0m
+Distance: 16.46 cm | Level: 0.00%
+[0;32mI (31882) SYSTEM: Sent! Status = 200[0m
+Distance: 57.56 cm | Level: 0.00%
+[0;32mI (33182) SYSTEM: Sent! Status = 200[0m
+Distance: 10.48 cm | Level: 8.91%
+[0;32mI (34482) SYSTEM: Sent! Status = 200[0m
+Distance: 11.00 cm | Level: 4.35%
+[0;32mI (35772) SYSTEM: Sent! Status = 200[0m
+Distance: 13.54 cm | Level: 0.00%
+[0;32mI (37062) SYSTEM: Sent! Status = 200[0m
+Distance: 38.90 cm | Level: 0.00%
+[0;32mI (38442) SYSTEM: Sent! Status = 200[0m
+Distance: 4.73 cm | Level: 58.84%
+[0;32mI (39732) SYSTEM: Sent! Status = 200[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x8 (TG1WDT_SYS_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (58) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (58) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (58) boot: Multicore bootloader[0m
+[0;32mI (62) boot: chip revision: v3.1[0m
+[0;32mI (64) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (68) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (72) boot.esp32: SPI Flash Size : 2MB[0m
+[0;33mW (75) boot.esp32: PRO CPU has been reset by WDT[0m
+[0;33mW (79) boot.esp32: WDT rst info: PRO CPU PC=0x40081515[0m
+[0;33mW (84) boot.esp32: WDT rst info: APP CPU PC=0x40081515[0m
+[0;32mI (89) boot: Enabling RNG early entropy source...[0m
+[0;32mI (94) boot: Partition Table:[0m
+[0;32mI (96) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (103) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (109) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (116) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (122) boot: End of partition table[0m
+[0;32mI (126) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec44h (126020) map[0m
+[0;32mI (178) esp_image: segment 1: paddr=0002ec6c vaddr=3ffb0000 size=013ach (  5036) load[0m
+[0;32mI (180) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9d7f8h (645112) map[0m
+[0;32mI (412) esp_image: segment 3: paddr=000cd820 vaddr=3ffb13ac size=0315ch ( 12636) load[0m
+[0;32mI (417) esp_image: segment 4: paddr=000d0984 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (453) esp_image: segment 5: paddr=000e5e74 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (464) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (464) boot: Disabling RNG early entropy source...[0m
+[0;32mI (474) cpu_start: Multicore app[0m
+ets Jul 29 2019 12:21:46
+
+rst:0x10 (RTCWDT_RTC_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (30) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (30) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (30) boot: Multicore bootloader[0m
+[0;32mI (33) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (43) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (51) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (60) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (73) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (83) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec44h (126020) map[0m
+[0;32mI (135) esp_image: segment 1: paddr=0002ec6c vaddr=3ffb0000 size=013ach (  5036) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9d7f8h (645112) map[0m
+[0;32mI (369) esp_image: segment 3: paddr=000cd820 vaddr=3ffb13ac size=0315ch ( 12636) load[0m
+[0;32mI (374) esp_image: segment 4: paddr=000d0984 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (409) esp_image: segment 5: paddr=000e5e74 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (420) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (421) boot: Disabling RNG early entropy source...[0m
+[0;32mI (431) cpu_start: Multicore app[0m
+[0;32mI (439) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (440) cpu_start: Pro cpu start user code[0m
+[0;32mI (440) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (441) app_init: Application information:[0m
+[0;32mI (445) app_init: Project name:     hardware[0m
+[0;32mI (449) app_init: App version:      1[0m
+[0;32mI (453) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (458) app_init: ELF file SHA256:  f18ebfa7a...[0m
+[0;32mI (462) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (467) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (471) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (475) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (479) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (485) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (490) heap_init: At 3FFB8F38 len 000270C8 (156 KiB): DRAM[0m
+[0;32mI (496) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (501) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (507) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (513) spi_flash: detected chip: generic[0m
+[0;32mI (516) spi_flash: flash io: dio[0m
+[0;33mW (518) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (542) main_task: Calling app_main()[0m
+[0;32mI (572) wifi:wifi driver task: 3ffc0828, prio:23, stack:6656, core=0[0m
+[0;32mI (582) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (582) wifi:wifi certification version: v7.0[0m
+[0;32mI (582) wifi:config NVS flash: enabled[0m
+[0;32mI (582) wifi:config nano formatting: disabled[0m
+[0;32mI (592) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (592) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (592) wifi:Init management short buffer num: 32[0m
+[0;32mI (602) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (602) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (612) wifi:Init static rx buffer num: 10[0m
+[0;32mI (612) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (622) wifi_init: rx ba win: 6[0m
+[0;32mI (622) wifi_init: accept mbox: 6[0m
+[0;32mI (622) wifi_init: tcpip mbox: 32[0m
+[0;32mI (622) wifi_init: udp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp tx win: 5760[0m
+[0;32mI (632) wifi_init: tcp rx win: 5760[0m
+[0;32mI (642) wifi_init: tcp mss: 1440[0m
+[0;32mI (642) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (642) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (652) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (652) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (742) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (762) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (762) wifi:enable tsf[0m
+[0;32mI (772) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (772) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (782) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (782) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (802) wifi:state: run -> init (0x2c0)[0m
+[0;32mI (812) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+Distance: 67.04 cm | Level: 0.00%
+[1;31mE (4012) esp-tls: [sock=54] cnnnereachable[0m
+[1;31mE (4012) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (4012) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (4022) SYSTEM: HTTP POST failed[0m
+Distance: 67.01 cm | Level: 0.00%
+[1;31mE (5362) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (5362) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (5362) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (5372) SYSTEM: HTTP POST failed[0m
+Distance: 38.40 cm | Level: 0.00%
+[1;31mE (6712) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (6712) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (6712) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (6722) SYSTEM: HTTP POST failed[0m
+Distance: 37.33 cm | Level: 0.00%
+[1;31mE (7972) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (7972) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (7972) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (7982) SYSTEM: HTTP POST failed[0m
+Distance: 36.24 cm | Level: 0.00%
+[1;31mE (9232) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (9232) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (9232) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (9242) SYSTEM: HTTP POST failed[0m
+Distance: 38.21 cm | Level: 0.00%
+[1;31mE (10492) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (10492) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (10492) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (10502) SYSTEM: HTTP POST failed[0m
+Distance: 36.94 cm | Level: 0.00%
+[1;31mE (11752) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (11752) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (11752) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (11762) SYSTEM: HTTP POST failed[0m
+Distance: 37.60 cm | Level: 0.00%
+[1;31mE (13012) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (13012) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (13012) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (13022) SYSTEM: HTTP POST failed[0m
+Distance: 42.61 cm | Level: 0.00%
+[1;31mE (14272) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (14272) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (14272) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (14282) SYSTEM: HTTP POST failed[0m
+Distance: 37.24 cm | Level: 0.00%
+[1;31mE (15532) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (15532) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (15532) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (15542) SYSTEM: HTTP POST failed[0m
+Distance: 36.57 cm | Level: 0.00%
+[1;31mE (16792) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (16792) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (16792) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (16802) SYSTEM: HTTP POST failed[0m
+Distance: 37.01 cm | Level: 0.00%
+[1;31mE (18052) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (18052) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (18052) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (18062) SYSTEM: HTTP POST failed[0m
+Distance: 37.44 cm | Level: 0.00%
+[1;31mE (19312) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (19312) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (19312) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (19322) SYSTEM: HTTP POST failed[0m
+Distance: 36.85 cm | Level: 0.00%
+[1;31mE (20572) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (20572) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (20572) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (20582) SYSTEM: HTTP POST failed[0m
+Distance: 36.44 cm | Level: 0.00%
+[1;31mE (21832) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (21832) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (21832) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (21842) SYSTEM: HTTP POST failed[0m
+Distance: 37.45 cm | Level: 0.00%
+[1;31mE (23092) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (23092) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (23092) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (23102) SYSTEM: HTTP POST failed[0m
+Distance: 36.96 cm | Level: 0.00%
+[1;31mE (24352) esp-tls: [sock=54] connect() error: Host is unreachable[0m
+[1;31mE (24352) transport_base: Failed to open a new connection: 32772[0m
+[1;31mE (24352) HTTP_CLIENT: Connection failed, sock < 0[0m
+[1;31mE (24362) SYSTEM: HTTP POST failed[0m

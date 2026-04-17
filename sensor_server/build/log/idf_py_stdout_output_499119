@@ -1,0 +1,526 @@
+Command: /home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python /home/rishabh/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 /home/rishabh/code/Innovathon/hardware/build/hardware.elf /home/rishabh/code/Innovathon/hardware/build/bootloader/bootloader.elf -m '/home/rishabh/.espressif/python_env/idf6.1_py3.14_env/bin/python' '/home/rishabh/esp-idf/tools/idf.py'
+ets�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0040,len:6376
+load:0x40078000,len:15900
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v6.1-dev-2002-gfa47e101d5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Apr 16 2026 15:09:06[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (32) boot: chip revision: v3.1[0m
+[0;32mI (35) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (39) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (42) boot.esp32: SPI Flash Size : 2MB[0m
+[0;32mI (46) boot: Enabling RNG early entropy source...[0m
+[0;32mI (50) boot: Partition Table:[0m
+[0;32mI (53) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (59) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (66) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (72) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (79) boot: End of partition table[0m
+[0;32mI (82) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=1ec44h (126020) map[0m
+[0;32mI (135) esp_image: segment 1: paddr=0002ec6c vaddr=3ffb0000 size=013ach (  5036) load[0m
+[0;32mI (137) esp_image: segment 2: paddr=00030020 vaddr=400d0020 size=9d7f4h (645108) map[0m
+[0;32mI (368) esp_image: segment 3: paddr=000cd81c vaddr=3ffb13ac size=0315ch ( 12636) load[0m
+[0;32mI (373) esp_image: segment 4: paddr=000d0980 vaddr=40080000 size=154e8h ( 87272) load[0m
+[0;32mI (409) esp_image: segment 5: paddr=000e5e70 vaddr=50000000 size=00028h (    40) load[0m
+[0;32mI (420) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (420) boot: Disabling RNG early entropy source...[0m
+[0;32mI (431) cpu_start: Multicore app[0m
+[0;32mI (439) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (439) cpu_start: Pro cpu start user code[0m
+[0;32mI (439) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (441) app_init: Application information:[0m
+[0;32mI (445) app_init: Project name:     hardware[0m
+[0;32mI (449) app_init: App version:      1[0m
+[0;32mI (452) app_init: Compile time:     Apr 16 2026 15:08:57[0m
+[0;32mI (457) app_init: ELF file SHA256:  a3e9ba895...[0m
+[0;32mI (462) app_init: ESP-IDF:          v6.1-dev-2002-gfa47e101d5[0m
+[0;32mI (467) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (471) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (475) efuse_init: Chip rev:         v3.1[0m
+[0;32mI (479) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (485) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (490) heap_init: At 3FFB8F38 len 000270C8 (156 KiB): DRAM[0m
+[0;32mI (495) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (501) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (506) heap_init: At 400954E8 len 0000AB18 (42 KiB): IRAM[0m
+[0;32mI (513) spi_flash: detected chip: generic[0m
+[0;32mI (515) spi_flash: flash io: dio[0m
+[0;33mW (518) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;32mI (532) main_task: Started on CPU0[0m
+[0;32mI (542) main_task: Calling app_main()[0m
+[0;32mI (572) wifi:wifi driver task: 3ffc0828, prio:23, stack:6656, core=0[0m
+[0;32mI (582) wifi:wifi firmware version: 1a4c082[0m
+[0;32mI (582) wifi:wifi certification version: v7.0[0m
+[0;32mI (582) wifi:config NVS flash: enabled[0m
+[0;32mI (582) wifi:config nano formatting: disabled[0m
+[0;32mI (592) wifi:Init data frame dynamic rx buffer num: 32[0m
+[0;32mI (592) wifi:Init static rx mgmt buffer num: 5[0m
+[0;32mI (592) wifi:Init management short buffer num: 32[0m
+[0;32mI (602) wifi:Init dynamic tx buffer num: 32[0m
+[0;32mI (602) wifi:Init static rx buffer size: 1600[0m
+[0;32mI (612) wifi:Init static rx buffer num: 10[0m
+[0;32mI (612) wifi:Init dynamic rx buffer num: 32[0m
+[0;32mI (622) wifi_init: rx ba win: 6[0m
+[0;32mI (622) wifi_init: accept mbox: 6[0m
+[0;32mI (622) wifi_init: tcpip mbox: 32[0m
+[0;32mI (622) wifi_init: udp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp mbox: 6[0m
+[0;32mI (632) wifi_init: tcp tx win: 5760[0m
+[0;32mI (632) wifi_init: tcp rx win: 5760[0m
+[0;32mI (632) wifi_init: tcp mss: 1440[0m
+[0;32mI (642) wifi_init: WiFi IRAM OP enabled[0m
+[0;32mI (642) wifi_init: WiFi RX IRAM OP enabled[0m
+[0;33mW (652) wifi:Password length matches WPA2 standards, authmode threshold changes from OPEN to WPA2[0m
+[0;32mI (652) phy_init: phy_version 4863,a3a4459,Oct 28 2025,14:30:06[0m
+[0;32mI (742) phy_init: Saving new calibration data due to checksum failure or outdated calibration data, mode(0)[0m
+[0;32mI (762) wifi:mode : sta (b0:cb:d8:03:8d:f4)[0m
+[0;32mI (762) wifi:enable tsf[0m
+[0;32mI (772) wifi:new:<1,0>, old:<1,0>, ap:<255,255>, sta:<1,0>, prof:1, snd_ch_cfg:0x0[0m
+[0;32mI (772) wifi:state: init -> auth (0xb0)[0m
+[0;32mI (782) wifi:state: auth -> assoc (0x0)[0m
+[0;32mI (792) wifi:state: assoc -> run (0x10)[0m
+[0;32mI (832) wifi:connected with JioFiber-Pi4T9, aid = 1, channel 1, BW20, bssid = aa:ca:e7:c1:85:65[0m
+[0;32mI (832) wifi:security: WPA2-PSK, phy: bgn, rssi: -47[0m
+[0;32mI (842) wifi:pm start, type: 1[0m
+
+[0;32mI (842) wifi:dp: 1, bi: 102400, li: 3, scale listen interval from 307200 us to 307200 us[0m
+[0;32mI (862) wifi:<ba-add>idx:0 (ifx:0, aa:ca:e7:c1:85:65), tid:0, ssn:0, winSize:64[0m
+[0;32mI (872) wifi:dp: 2, bi: 102400, li: 4, scale listen interval from 307200 us to 409600 us[0m
+[0;32mI (872) wifi:AP's beacon interval = 102400 us, DTIM period = 2[0m
+[0;32mI (1872) esp_netif_handlers: sta ip: 192.168.29.131, mask: 255.255.255.0, gw: 192.168.29.1[0m
+Distance: 22.39 cm | Level: 88.80%
+[0;32mI (4262) SYSTEM: Sent! Status = 200[0m
+Distance: 22.27 cm | Level: 88.87%
+[0;32mI (5572) SYSTEM: Sent! Status = 200[0m
+Distance: 22.36 cm | Level: 88.82%
+[0;32mI (6882) SYSTEM: Sent! Status = 200[0m
+Distance: 22.09 cm | Level: 88.96%
+[0;32mI (8172) SYSTEM: Sent! Status = 200[0m
+Distance: 39.43 cm | Level: 80.28%
+[0;32mI (9482) SYSTEM: Sent! Status = 200[0m
+Distance: 42.01 cm | Level: 78.99%
+[0;32mI (10782) SYSTEM: Sent! Status = 200[0m
+Distance: 40.14 cm | Level: 79.93%
+[0;32mI (12182) SYSTEM: Sent! Status = 200[0m
+Distance: 37.61 cm | Level: 81.20%
+[0;32mI (13482) SYSTEM: Sent! Status = 200[0m
+Distance: 29.59 cm | Level: 85.20%
+[0;32mI (14782) SYSTEM: Sent! Status = 200[0m
+Distance: 30.65 cm | Level: 84.67%
+[0;32mI (16082) SYSTEM: Sent! Status = 200[0m
+Distance: 33.37 cm | Level: 83.32%
+[0;32mI (17422) SYSTEM: Sent! Status = 200[0m
+Distance: 45.78 cm | Level: 77.11%
+[0;32mI (18742) SYSTEM: Sent! Status = 200[0m
+Distance: 39.02 cm | Level: 80.49%
+[0;32mI (20032) SYSTEM: Sent! Status = 200[0m
+Distance: 38.52 cm | Level: 80.74%
+[0;32mI (21332) SYSTEM: Sent! Status = 200[0m
+Distance: 38.50 cm | Level: 80.75%
+[0;32mI (22682) SYSTEM: Sent! Status = 200[0m
+Distance: 140.38 cm | Level: 29.81%
+[0;32mI (24032) SYSTEM: Sent! Status = 200[0m
+Distance: 136.98 cm | Level: 31.51%
+[0;32mI (25372) SYSTEM: Sent! Status = 200[0m
+Distance: 153.37 cm | Level: 23.32%
+[0;32mI (26702) SYSTEM: Sent! Status = 200[0m
+Distance: 148.78 cm | Level: 25.61%
+[0;32mI (28052) SYSTEM: Sent! Status = 200[0m
+Distance: 134.03 cm | Level: 32.98%
+[0;32mI (29402) SYSTEM: Sent! Status = 200[0m
+Distance: 134.19 cm | Level: 32.90%
+[0;32mI (30742) SYSTEM: Sent! Status = 200[0m
+Distance: 148.90 cm | Level: 25.55%
+[0;32mI (32082) SYSTEM: Sent! Status = 200[0m
+Distance: 139.67 cm | Level: 30.16%
+[0;32mI (33422) SYSTEM: Sent! Status = 200[0m
+Distance: 138.59 cm | Level: 30.71%
+[0;32mI (34762) SYSTEM: Sent! Status = 200[0m
+Distance: 134.41 cm | Level: 32.79%
+[0;32mI (36112) SYSTEM: Sent! Status = 200[0m
+Distance: 137.02 cm | Level: 31.49%
+[0;32mI (37452) SYSTEM: Sent! Status = 200[0m
+Distance: 136.86 cm | Level: 31.57%
+[0;32mI (38792) SYSTEM: Sent! Status = 200[0m
+Distance: 134.31 cm | Level: 32.85%
+[0;32mI (40142) SYSTEM: Sent! Status = 200[0m
+Distance: 134.84 cm | Level: 32.58%
+[0;32mI (41482) SYSTEM: Sent! Status = 200[0m
+Distance: 151.89 cm | Level: 24.05%
+[0;32mI (42832) SYSTEM: Sent! Status = 200[0m
+Distance: 134.66 cm | Level: 32.67%
+[0;32mI (44172) SYSTEM: Sent! Status = 200[0m
+Distance: 134.12 cm | Level: 32.94%
+[0;32mI (45502) SYSTEM: Sent! Status = 200[0m
+Distance: 136.85 cm | Level: 31.57%
+[0;32mI (46842) SYSTEM: Sent! Status = 200[0m
+Distance: 134.69 cm | Level: 32.66%
+[0;32mI (48182) SYSTEM: Sent! Status = 200[0m
+Distance: 136.04 cm | Level: 31.98%
+[0;32mI (49512) SYSTEM: Sent! Status = 200[0m
+Distance: 148.57 cm | Level: 25.72%
+[0;32mI (50862) SYSTEM: Sent! Status = 200[0m
+Distance: 144.12 cm | Level: 27.94%
+[0;32mI (52202) SYSTEM: Sent! Status = 200[0m
+Distance: 133.42 cm | Level: 33.29%
+[0;32mI (53552) SYSTEM: Sent! Status = 200[0m
+Distance: 137.62 cm | Level: 31.19%
+[0;32mI (54892) SYSTEM: Sent! Status = 200[0m
+Distance: 138.35 cm | Level: 30.83%
+[0;32mI (56232) SYSTEM: Sent! Status = 200[0m
+Distance: 133.94 cm | Level: 33.03%
+[0;32mI (57572) SYSTEM: Sent! Status = 200[0m
+Distance: 155.34 cm | Level: 22.33%
+[0;32mI (58902) SYSTEM: Sent! Status = 200[0m
+Distance: 156.55 cm | Level: 21.73%
+[0;32mI (60252) SYSTEM: Sent! Status = 200[0m
+Distance: 148.63 cm | Level: 25.68%
+[0;32mI (61582) SYSTEM: Sent! Status = 200[0m
+Distance: 140.49 cm | Level: 29.76%
+[0;32mI (62922) SYSTEM: Sent! Status = 200[0m
+Distance: 134.20 cm | Level: 32.90%
+[0;32mI (64272) SYSTEM: Sent! Status = 200[0m
+Distance: 139.44 cm | Level: 30.28%
+[0;32mI (65612) SYSTEM: Sent! Status = 200[0m
+Distance: 136.70 cm | Level: 31.65%
+[0;32mI (66952) SYSTEM: Sent! Status = 200[0m
+Distance: 135.43 cm | Level: 32.28%
+[0;32mI (68292) SYSTEM: Sent! Status = 200[0m
+Distance: 135.70 cm | Level: 32.15%
+[0;32mI (69622) SYSTEM: Sent! Status = 200[0m
+Distance: 63.46 cm | Level: 68.27%
+[0;32mI (70972) SYSTEM: Sent! Status = 200[0m
+Distance: 33.52 cm | Level: 83.24%
+[0;32mI (72322) SYSTEM: Sent! Status = 200[0m
+Distance: 37.54 cm | Level: 81.23%
+[0;32mI (73612) SYSTEM: Sent! Status = 200[0m
+Distance: 35.72 cm | Level: 82.14%
+[0;32mI (74912) SYSTEM: Sent! Status = 200[0m
+Distance: 33.59 cm | Level: 83.20%
+[0;32mI (76212) SYSTEM: Sent! Status = 200[0m
+Distance: 36.89 cm | Level: 81.56%
+[0;32mI (77622) SYSTEM: Sent! Status = 200[0m
+Distance: 35.33 cm | Level: 82.33%
+[0;32mI (78942) SYSTEM: Sent! Status = 200[0m
+Distance: 52.34 cm | Level: 73.83%
+[0;32mI (80342) SYSTEM: Sent! Status = 200[0m
+Distance: 51.93 cm | Level: 74.03%
+[0;32mI (81672) SYSTEM: Sent! Status = 200[0m
+Distance: 61.87 cm | Level: 69.06%
+[0;32mI (83002) SYSTEM: Sent! Status = 200[0m
+Distance: 67.69 cm | Level: 66.16%
+[0;32mI (84322) SYSTEM: Sent! Status = 200[0m
+Distance: 56.49 cm | Level: 71.75%
+[0;32mI (85672) SYSTEM: Sent! Status = 200[0m
+Distance: 57.48 cm | Level: 71.26%
+[0;32mI (86972) SYSTEM: Sent! Status = 200[0m
+Distance: 57.73 cm | Level: 71.14%
+[0;32mI (88252) SYSTEM: Sent! Status = 200[0m
+Distance: 58.32 cm | Level: 70.84%
+[0;32mI (89552) SYSTEM: Sent! Status = 200[0m
+Distance: 64.29 cm | Level: 67.86%
+[0;32mI (90842) SYSTEM: Sent! Status = 200[0m
+Distance: 71.64 cm | Level: 64.18%
+[0;32mI (92172) SYSTEM: Sent! Status = 200[0m
+Distance: 60.31 cm | Level: 69.85%
+[0;32mI (93452) SYSTEM: Sent! Status = 200[0m
+Distance: 54.26 cm | Level: 72.87%
+[0;32mI (94742) SYSTEM: Sent! Status = 200[0m
+Distance: 116.66 cm | Level: 41.67%
+[0;32mI (96042) SYSTEM: Sent! Status = 200[0m
+Distance: 53.21 cm | Level: 73.40%
+[0;32mI (97322) SYSTEM: Sent! Status = 200[0m
+Distance: 45.82 cm | Level: 77.09%
+[0;32mI (98622) SYSTEM: Sent! Status = 200[0m
+Distance: 89.33 cm | Level: 55.33%
+[0;32mI (99932) SYSTEM: Sent! Status = 200[0m
+Distance: 62.05 cm | Level: 68.97%
+[0;32mI (101232) SYSTEM: Sent! Status = 200[0m
+Distance: 47.76 cm | Level: 76.12%
+[0;32mI (102512) SYSTEM: Sent! Status = 200[0m
+Distance: 55.32 cm | Level: 72.34%
+[0;32mI (103822) SYSTEM: Sent! Status = 200[0m
+Distance: 69.36 cm | Level: 65.32%
+[0;32mI (105132) SYSTEM: Sent! Status = 200[0m
+Distance: 54.84 cm | Level: 72.58%
+[0;32mI (106422) SYSTEM: Sent! Status = 200[0m
+Distance: 62.13 cm | Level: 68.93%
+[0;32mI (107712) SYSTEM: Sent! Status = 200[0m
+Distance: 65.08 cm | Level: 67.46%
+[0;32mI (108992) SYSTEM: Sent! Status = 200[0m
+Distance: 57.77 cm | Level: 71.11%
+[0;32mI (110292) SYSTEM: Sent! Status = 200[0m
+No valid reading
+Distance: 57.18 cm | Level: 71.41%
+[0;32mI (113062) SYSTEM: Sent! Status = 200[0m
+Distance: 56.03 cm | Level: 71.99%
+[0;32mI (114352) SYSTEM: Sent! Status = 200[0m
+Distance: 42.99 cm | Level: 78.51%
+[0;32mI (115652) SYSTEM: Sent! Status = 200[0m
+Distance: 52.68 cm | Level: 73.66%
+[0;32mI (116942) SYSTEM: Sent! Status = 200[0m
+Distance: 53.31 cm | Level: 73.35%
+[0;32mI (118252) SYSTEM: Sent! Status = 200[0m
+Distance: 54.78 cm | Level: 72.61%
+[0;32mI (119542) SYSTEM: Sent! Status = 200[0m
+Distance: 55.56 cm | Level: 72.22%
+[0;32mI (120842) SYSTEM: Sent! Status = 200[0m
+Distance: 60.99 cm | Level: 69.51%
+[0;32mI (122132) SYSTEM: Sent! Status = 200[0m
+Distance: 57.50 cm | Level: 71.25%
+[0;32mI (123412) SYSTEM: Sent! Status = 200[0m
+Distance: 61.58 cm | Level: 69.21%
+[0;32mI (124712) SYSTEM: Sent! Status = 200[0m
+Distance: 64.86 cm | Level: 67.57%
+[0;32mI (126032) SYSTEM: Sent! Status = 200[0m
+Distance: 65.18 cm | Level: 67.41%
+[0;32mI (127322) SYSTEM: Sent! Status = 200[0m
+Distance: 65.87 cm | Level: 67.07%
+[0;32mI (128622) SYSTEM: Sent! Status = 200[0m
+Distance: 68.43 cm | Level: 65.79%
+[0;32mI (129992) SYSTEM: Sent! Status = 200[0m
+Distance: 71.07 cm | Level: 64.47%
+[0;32mI (131312) SYSTEM: Sent! Status = 200[0m
+Distance: 67.59 cm | Level: 66.20%
+[0;32mI (132662) SYSTEM: Sent! Status = 200[0m
+Distance: 64.63 cm | Level: 67.69%
+[0;32mI (133952) SYSTEM: Sent! Status = 200[0m
+Distance: 54.79 cm | Level: 72.61%
+[0;32mI (135242) SYSTEM: Sent! Status = 200[0m
+Distance: 57.33 cm | Level: 71.34%
+[0;32mI (136542) SYSTEM: Sent! Status = 200[0m
+Distance: 53.29 cm | Level: 73.36%
+[0;32mI (137922) SYSTEM: Sent! Status = 200[0m
+Distance: 29.88 cm | Level: 85.06%
+[0;32mI (139212) SYSTEM: Sent! Status = 200[0m
+Distance: 24.48 cm | Level: 87.76%
+[0;32mI (140502) SYSTEM: Sent! Status = 200[0m
+Distance: 23.86 cm | Level: 88.07%
+[0;32mI (141802) SYSTEM: Sent! Status = 200[0m
+Distance: 23.56 cm | Level: 88.22%
+[0;32mI (143082) SYSTEM: Sent! Status = 200[0m
+Distance: 23.80 cm | Level: 88.10%
+[0;32mI (144402) SYSTEM: Sent! Status = 200[0m
+Distance: 24.54 cm | Level: 87.73%
+[0;32mI (145732) SYSTEM: Sent! Status = 200[0m
+Distance: 24.28 cm | Level: 87.86%
+[0;32mI (147052) SYSTEM: Sent! Status = 200[0m
+Distance: 24.01 cm | Level: 87.99%
+[0;32mI (148342) SYSTEM: Sent! Status = 200[0m
+Distance: 25.08 cm | Level: 87.46%
+[0;32mI (149922) SYSTEM: Sent! Status = 200[0m
+Distance: 24.77 cm | Level: 87.61%
+[0;32mI (151252) SYSTEM: Sent! Status = 200[0m
+Distance: 25.23 cm | Level: 87.38%
+[0;32mI (152572) SYSTEM: Sent! Status = 200[0m
+Distance: 24.56 cm | Level: 87.72%
+[0;32mI (153902) SYSTEM: Sent! Status = 200[0m
+Distance: 23.65 cm | Level: 88.17%
+[0;32mI (155622) SYSTEM: Sent! Status = 200[0m
+Distance: 27.18 cm | Level: 86.41%
+[0;32mI (157062) SYSTEM: Sent! Status = 200[0m
+Distance: 24.14 cm | Level: 87.93%
+[0;32mI (158602) SYSTEM: Sent! Status = 200[0m
+Distance: 26.56 cm | Level: 86.72%
+[0;32mI (159882) SYSTEM: Sent! Status = 200[0m
+Distance: 23.95 cm | Level: 88.03%
+[0;32mI (161182) SYSTEM: Sent! Status = 200[0m
+Distance: 23.33 cm | Level: 88.33%
+[0;32mI (162722) SYSTEM: Sent! Status = 200[0m
+Distance: 23.34 cm | Level: 88.33%
+[0;32mI (164052) SYSTEM: Sent! Status = 200[0m
+Distance: 23.18 cm | Level: 88.41%
+[0;32mI (165572) SYSTEM: Sent! Status = 200[0m
+Distance: 23.19 cm | Level: 88.40%
+[0;32mI (167002) SYSTEM: Sent! Status = 200[0m
+Distance: 21.32 cm | Level: 89.34%
+[0;32mI (168522) SYSTEM: Sent! Status = 200[0m
+Distance: 23.26 cm | Level: 88.37%
+[0;32mI (169822) SYSTEM: Sent! Status = 200[0m
+Distance: 23.80 cm | Level: 88.10%
+[0;32mI (171302) SYSTEM: Sent! Status = 200[0m
+Distance: 25.11 cm | Level: 87.45%
+[0;32mI (172652) SYSTEM: Sent! Status = 200[0m
+Distance: 25.69 cm | Level: 87.15%
+[0;32mI (174002) SYSTEM: Sent! Status = 200[0m
+Distance: 35.68 cm | Level: 82.16%
+[0;32mI (175802) SYSTEM: Sent! Status = 200[0m
+Distance: 23.48 cm | Level: 88.26%
+[0;32mI (177242) SYSTEM: Sent! Status = 200[0m
+Distance: 54.52 cm | Level: 72.74%
+[0;32mI (178782) SYSTEM: Sent! Status = 200[0m
+Distance: 36.32 cm | Level: 81.84%
+[0;32mI (180422) SYSTEM: Sent! Status = 200[0m
+Distance: 25.79 cm | Level: 87.10%
+[0;32mI (181862) SYSTEM: Sent! Status = 200[0m
+Distance: 24.16 cm | Level: 87.92%
+[0;32mI (183152) SYSTEM: Sent! Status = 200[0m
+Distance: 57.61 cm | Level: 71.20%
+[0;32mI (184492) SYSTEM: Sent! Status = 200[0m
+Distance: 24.15 cm | Level: 87.93%
+[0;32mI (185942) SYSTEM: Sent! Status = 200[0m
+Distance: 23.78 cm | Level: 88.11%
+[0;32mI (187232) SYSTEM: Sent! Status = 200[0m
+Distance: 23.68 cm | Level: 88.16%
+[0;32mI (188712) SYSTEM: Sent! Status = 200[0m
+Distance: 55.63 cm | Level: 72.18%
+[0;32mI (190352) SYSTEM: Sent! Status = 200[0m
+Distance: 26.46 cm | Level: 86.77%
+[0;32mI (191792) SYSTEM: Sent! Status = 200[0m
+Distance: 25.69 cm | Level: 87.15%
+[0;32mI (193212) SYSTEM: Sent! Status = 200[0m
+Distance: 26.69 cm | Level: 86.65%
+[0;32mI (194562) SYSTEM: Sent! Status = 200[0m
+Distance: 24.08 cm | Level: 87.96%
+[0;32mI (196082) SYSTEM: Sent! Status = 200[0m
+Distance: 21.53 cm | Level: 89.24%
+[0;32mI (197522) SYSTEM: Sent! Status = 200[0m
+Distance: 23.76 cm | Level: 88.12%
+[0;32mI (198862) SYSTEM: Sent! Status = 200[0m
+Distance: 25.77 cm | Level: 87.11%
+[0;32mI (200172) SYSTEM: Sent! Status = 200[0m
+Distance: 21.83 cm | Level: 89.08%
+[0;32mI (201452) SYSTEM: Sent! Status = 200[0m
+Distance: 24.91 cm | Level: 87.55%
+[0;32mI (203052) SYSTEM: Sent! Status = 200[0m
+Distance: 23.54 cm | Level: 88.23%
+[0;32mI (204342) SYSTEM: Sent! Status = 200[0m
+Distance: 34.92 cm | Level: 82.54%
+[0;32mI (205702) SYSTEM: Sent! Status = 200[0m
+Distance: 46.68 cm | Level: 76.66%
+[0;32mI (207152) SYSTEM: Sent! Status = 200[0m
+Distance: 32.99 cm | Level: 83.51%
+[0;32mI (208512) SYSTEM: Sent! Status = 200[0m
+Distance: 32.05 cm | Level: 83.98%
+[0;32mI (210112) SYSTEM: Sent! Status = 200[0m
+Distance: 34.74 cm | Level: 82.63%
+[0;32mI (211442) SYSTEM: Sent! Status = 200[0m
+Distance: 27.61 cm | Level: 86.19%
+[0;32mI (213012) SYSTEM: Sent! Status = 200[0m
+Distance: 13.72 cm | Level: 93.14%
+[0;32mI (214412) SYSTEM: Sent! Status = 200[0m
+Distance: 19.64 cm | Level: 90.18%
+[0;32mI (215702) SYSTEM: Sent! Status = 200[0m
+Distance: 23.92 cm | Level: 88.04%
+[0;32mI (217032) SYSTEM: Sent! Status = 200[0m
+Distance: 29.93 cm | Level: 85.04%
+[0;32mI (218372) SYSTEM: Sent! Status = 200[0m
+Distance: 26.93 cm | Level: 86.54%
+[0;32mI (219782) SYSTEM: Sent! Status = 200[0m
+Distance: 25.88 cm | Level: 87.06%
+[0;32mI (221072) SYSTEM: Sent! Status = 200[0m
+Distance: 22.91 cm | Level: 88.55%
+[0;32mI (222362) SYSTEM: Sent! Status = 200[0m
+Distance: 23.86 cm | Level: 88.07%
+[0;32mI (223772) SYSTEM: Sent! Status = 200[0m
+Distance: 22.19 cm | Level: 88.91%
+[0;32mI (225062) SYSTEM: Sent! Status = 200[0m
+Distance: 25.99 cm | Level: 87.01%
+[0;32mI (226412) SYSTEM: Sent! Status = 200[0m
+Distance: 25.28 cm | Level: 87.36%
+[0;32mI (227712) SYSTEM: Sent! Status = 200[0m
+Distance: 25.18 cm | Level: 87.41%
+[0;32mI (229102) SYSTEM: Sent! Status = 200[0m
+Distance: 14.47 cm | Level: 92.76%
+[0;32mI (230492) SYSTEM: Sent! Status = 200[0m
+Distance: 11.59 cm | Level: 94.20%
+[0;32mI (231912) SYSTEM: Sent! Status = 200[0m
+No valid reading
+Distance: 11.42 cm | Level: 94.29%
+[0;32mI (235012) SYSTEM: Sent! Status = 200[0m
+Distance: 31.68 cm | Level: 84.16%
+[0;32mI (236322) SYSTEM: Sent! Status = 200[0m
+Distance: 27.75 cm | Level: 86.13%
+[0;32mI (237612) SYSTEM: Sent! Status = 200[0m
+Distance: 56.83 cm | Level: 71.59%
+[0;32mI (239002) SYSTEM: Sent! Status = 200[0m
+Distance: 60.41 cm | Level: 69.79%
+[0;32mI (240372) SYSTEM: Sent! Status = 200[0m
+Distance: 48.87 cm | Level: 75.56%
+[0;32mI (241672) SYSTEM: Sent! Status = 200[0m
+No valid reading
+No valid reading
+Distance: 61.56 cm | Level: 69.22%
+[0;32mI (245822) SYSTEM: Sent! Status = 200[0m
+Distance: 25.23 cm | Level: 87.39%
+[0;32mI (247102) SYSTEM: Sent! Status = 200[0m
+Distance: 44.87 cm | Level: 77.57%
+[0;32mI (248402) SYSTEM: Sent! Status = 200[0m
+Distance: 57.32 cm | Level: 71.34%
+[0;32mI (249712) SYSTEM: Sent! Status = 200[0m
+Distance: 50.46 cm | Level: 74.77%
+[0;32mI (251122) SYSTEM: Sent! Status = 200[0m
+Distance: 27.09 cm | Level: 86.45%
+[0;32mI (252452) SYSTEM: Sent! Status = 200[0m
+Distance: 48.36 cm | Level: 75.82%
+[0;32mI (253732) SYSTEM: Sent! Status = 200[0m
+Distance: 53.41 cm | Level: 73.30%
+[0;32mI (255022) SYSTEM: Sent! Status = 200[0m
+Distance: 53.91 cm | Level: 73.04%
+[0;32mI (256322) SYSTEM: Sent! Status = 200[0m
+Distance: 27.16 cm | Level: 86.42%
+[0;32mI (257622) SYSTEM: Sent! Status = 200[0m
+Distance: 25.30 cm | Level: 87.35%
+[0;32mI (258922) SYSTEM: Sent! Status = 200[0m
+Distance: 57.65 cm | Level: 71.18%
+[0;32mI (260272) SYSTEM: Sent! Status = 200[0m
+Distance: 58.56 cm | Level: 70.72%
+[0;32mI (261592) SYSTEM: Sent! Status = 200[0m
+Distance: 26.75 cm | Level: 86.62%
+[0;32mI (262972) SYSTEM: Sent! Status = 200[0m
+Distance: 56.02 cm | Level: 71.99%
+[0;32mI (264282) SYSTEM: Sent! Status = 200[0m
+Distance: 45.44 cm | Level: 77.28%
+[0;32mI (265572) SYSTEM: Sent! Status = 200[0m
+Distance: 58.22 cm | Level: 70.89%
+[0;32mI (266852) SYSTEM: Sent! Status = 200[0m
+Distance: 56.56 cm | Level: 71.72%
+[0;32mI (268142) SYSTEM: Sent! Status = 200[0m
+Distance: 54.77 cm | Level: 72.61%
+[0;32mI (269472) SYSTEM: Sent! Status = 200[0m
+Distance: 55.67 cm | Level: 72.17%
+[0;32mI (270872) SYSTEM: Sent! Status = 200[0m
+No valid reading
+Distance: 26.45 cm | Level: 86.77%
+[0;32mI (273552) SYSTEM: Sent! Status = 200[0m
+Distance: 24.04 cm | Level: 87.98%
+[0;32mI (274852) SYSTEM: Sent! Status = 200[0m
+Distance: 23.99 cm | Level: 88.00%
+[0;32mI (276142) SYSTEM: Sent! Status = 200[0m
+Distance: 24.42 cm | Level: 87.79%
+[0;32mI (277432) SYSTEM: Sent! Status = 200[0m
+Distance: 26.49 cm | Level: 86.76%
+[0;32mI (278732) SYSTEM: Sent! Status = 200[0m
+Distance: 27.67 cm | Level: 86.16%
+[0;32mI (280052) SYSTEM: Sent! Status = 200[0m
+Distance: 28.12 cm | Level: 85.94%
+[0;32mI (281332) SYSTEM: Sent! Status = 200[0m
+Distance: 27.48 cm | Level: 86.26%
+[0;32mI (282722) SYSTEM: Sent! Status = 200[0m
+Distance: 28.33 cm | Level: 85.84%
+[0;32mI (284002) SYSTEM: Sent! Status = 200[0m
+Distance: 50.01 cm | Level: 75.00%
+[0;32mI (285342) SYSTEM: Sent! Status = 200[0m
+Distance: 61.43 cm | Level: 69.29%
+[0;32mI (286662) SYSTEM: Sent! Status = 200[0m
+Distance: 64.27 cm | Level: 67.87%
+[0;32mI (287972) SYSTEM: Sent! Status = 200[0m
+Distance: 34.82 cm | Level: 82.59%
+[0;32mI (289272) SYSTEM: Sent! Status = 200[0m
+Distance: 26.65 cm | Level: 86.67%
+[0;32mI (290572) SYSTEM: Sent! Status = 200[0m
+No valid reading
+Distance: 60.79 cm | Level: 69.60%
+[0;32mI (293262) SYSTEM: Sent! Status = 200[0m
+Distance: 59.09 cm | Level: 70.45%
+[0;32mI (294612) SYSTEM: Sent! Status = 200[0m
+Distance: 42.19 cm | Level: 78.90%
+[0;32mI (295932) SYSTEM: Sent! Status = 200[0m
